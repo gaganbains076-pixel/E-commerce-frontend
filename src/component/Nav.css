@@ -1,0 +1,15 @@
+.a{
+    display: flex;
+    justify-content: space-around;
+    background-color: aqua;
+    padding: 10px;
+    list-style: none;
+
+}
+.a input{
+    border-radius: 5px;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
