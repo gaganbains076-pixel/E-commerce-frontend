@@ -5,6 +5,7 @@ import App from "./App.jsx";
 import SearchProvider from "./context/SearchProvider.jsx";
 
 
+
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <SearchProvider>
