@@ -248,7 +248,7 @@ setlogin(!login)
             {login ? "Login" : "Signup"}
           </span>
         </p>
-<button >logout</button>
+{/* <button >logout</button> */}
       </form>
     </div>
   );
