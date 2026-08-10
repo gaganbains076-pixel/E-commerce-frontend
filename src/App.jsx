@@ -33,34 +33,34 @@
 // }
 // export default App
 
-import {BrowserRouter,Routes,Route} from "react-router-dom"
+// import {BrowserRouter,Routes,Route} from "react-router-dom"
 
-import {BrowserRouter, Routes, Route} from "react-router-dom"
+// import {BrowserRouter, Routes, Route} from "react-router-dom"
 
-import Page from "./pages/page";
-import Home from "./pages/home";
-import About from "./pages/About";
-import Services from "./pages/Services";
+// import Page from "./pages/page";
+// import Home from "./pages/home";
+// import About from "./pages/About";
+// import Services from "./pages/Services";
 
-function App() {
-  return(
-    <>
-    <BrowserRouter>
+// function App() {
+//   return(
+//     <>
+//     <BrowserRouter>
     
-      <Page />
+//       <Page />
       
-      <Routes>
-        <Route path="/" element={<h1> Welcome to my Content Writer Website</h1>}/>
-        <Route path="/home" element={<Home />}/> 
-        <Route path="/about" element={<About />}/>
-        <Route path="/services" element={<Services />}/>
+//       <Routes>
+//         <Route path="/" element={<h1> Welcome to my Content Writer Website</h1>}/>
+//         <Route path="/home" element={<Home />}/> 
+//         <Route path="/about" element={<About />}/>
+//         <Route path="/services" element={<Services />}/>
 
-    </Routes>
-    </BrowserRouter>
-    </>
-  )
-}
-export default App
+//     </Routes>
+//     </BrowserRouter>
+//     </>
+//   )
+// }
+// export default App
 
 
 
