@@ -38,7 +38,8 @@ const Nav = () => {
           <img
             src="https://cdn-icons-png.flaticon.com/512/25/25694.png"
             alt="logo"
-            className="w-12 h-12 rounded-full hover:scale-110 transition duration-300"
+            // className="w-12 h-12 rounded-full hover:scale-110 transition duration-300"
+            className="h-10 w-auto"
           />
         </Link>
 

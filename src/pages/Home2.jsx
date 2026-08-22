@@ -28,13 +28,13 @@ const Home1=()=>{
   return (
     <>
     <div
-      className="h-screen bg-cover bg-center flex items-center justify-center"
+      className="min-h-screen bg-cover bg-center flex items-center justify-center"
       style={{
         backgroundImage: `url(${gym})`
       }}
     >
       <div className="text-center text-white bg-black/50 p-10 rounded-xl">
-        <h1 className="text-3xl font-bold mb-4">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
          Train with <span className="text-orange-500">Purpose.</span>
   <br />
   Rise with <span className="text-orange-500">AARISE.</span>
@@ -42,7 +42,9 @@ const Home1=()=>{
         </h1>
 
         <p className="text-xl mb-6">
-       <p className="text-xl mb-6 text-gray-300 leading-8 max-w-2xl mx-auto">
+       {/* <p className="text-xl mb-6 text-gray-300 leading-8 max-w-2xl mx-auto"> */}
+
+       <p className="text-base sm:text-lg md:text-xl text-gray-300 leading-7 max-w-md mx-auto mb-6" >
   Push your limits, embrace every challenge, and become the strongest
   version of yourself with AARISE.
 </p>
@@ -72,8 +74,8 @@ const Home1=()=>{
 
   </div>
 
-  <div className="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
-
+  {/* <div className="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6"> */}
+  <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 px-4 sm:px-6">
     
 
     <div className="bg-zinc-900 rounded-2xl p-8 text-center border border-zinc-700 hover:border-orange-500 hover:-translate-y-2 transition duration-300">
@@ -243,10 +245,11 @@ const Home1=()=>{
 
 <section className="bg-zinc-950 text-white py-16">
 
-  <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+  {/* <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center"> */}
+  <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-center px-4">
 
     <div>
-      <h2 className="text-5xl font-bold text-orange-500">5000+</h2>
+      <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-orange-500">5000+</h2>
       <p className="mt-3 text-gray-300 text-lg">
         Happy Members
       </p>
