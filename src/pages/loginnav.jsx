@@ -179,7 +179,8 @@ import {
   FaEyeSlash,
 } from "react-icons/fa";
 
-const API_URL = "http://localhost:3000/api/users";
+// const API_URL = "http://localhost:3000/api/users";
+const API_URL = "https://aarise5-backend.onrender.com/api/products";
 
 const Loginnav = () => {
   const [isSignUp, setIsSignUp] = useState(false);

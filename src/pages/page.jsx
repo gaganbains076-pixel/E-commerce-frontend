@@ -452,7 +452,8 @@ import { FaSearch, FaBars, FaTimes } from "react-icons/fa";
 import logo from "../assets/aarise-logo2.png";
 import { SearchContext } from "../context/SearchProvider";
 
-const API_URL = "http://localhost:3000/api/products";
+//const API_URL = "http://localhost:3000/api/products";
+const API_URL = "https://aarise5-backend.onrender.com/api/products";
 
 const websitePages = [
   {

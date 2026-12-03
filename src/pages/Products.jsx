@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 
-const API_URL = "http://localhost:3000/api/products";
+// const API_URL = "http://localhost:3000/api/products";
+const API_URL = "https://aarise5-backend.onrender.com/api/products";
 const CART_KEY = "aariseCart";
 
 const filters = [
