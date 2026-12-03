@@ -25,6 +25,8 @@
 //  
 
 import "./about1.css";
+import { Link } from "react-router-dom";
+
 
 const About = () => {
   return (
@@ -184,7 +186,11 @@ const About = () => {
           <span> "ਚੜ੍ਹਦੀ ਕਲਾ"</span>.
         </p>
 
-        <button>Join AARISE</button>
+      
+        {/* <button>Join AARISE</button> */}
+         <Link to="/Membership">
+    <button>Join AARISE</button>
+  </Link>
 
       </section>
 
