@@ -64,7 +64,64 @@
 
 
 
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
+// import Page from "./pages/page";
+// import Home1 from "./pages/Home2";
+// import About from "./pages/About";
+// import Trainers from "./pages/Trainers";
+// import Membership from "./pages/Membership";
+// import Contact from "./pages/Contact";
+// import BMI from "./pages/BMI";
+// import Loginnav from "./pages/loginnav";
+// import Calories from "./pages/calories";
+// import Water from "./pages/water";
+// import Bodyinfo from "./pages/Bodyinfo";
+// import Mindtrainer from "./pages/Mindtrainer";
+// // import Products from "./pages/Products";
+
+
+
+// // import Shop from "./component/Shop";
+// // import State from "./component/State";
+
+// const App=()=>{
+//   return(
+//    <>
+//    <BrowserRouter>
+//    <Page/>
+//    <Routes>
+//   <Route path="/" element={<Home1 />}/>
+//   <Route path="BMI" element={<BMI/>}/>
+//   <Route path="calories" element={<Calories/>}/>
+//   <Route path="water" element={<Water/>}/>
+//   <Route path="bodyinfo" element={<Bodyinfo/>}/>
+//   <Route path="Mindtrainer" element={<Mindtrainer/>}/>
+//   <Route path="/about" element={<About/>}/>
+//    {/* <Route path="/state" element={<State/>}/> */}
+  
+//   <Route path="/trainers" element={<Trainers/>}/>
+  
+//   <Route path="/membership" element={<Membership/>}/>
+//   <Route path="/loginnav"  element={<Loginnav/>}/>
+//     {/* <Route path="/shop" element={<Shop/>}/> */}
+//     <Route path="/contact" element={<Contact/>}/>
+//     {/* //<Route path="/products" element={<Products />} />
+//     <Route path="/products/:id" element={<Products />} /> */}
+//    </Routes>
+   
+  
+//    </BrowserRouter>
+//    </>
+//   )
+// }
+// export default App
+
+
+
+
+
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Page from "./pages/page";
 import Home1 from "./pages/Home2";
 import About from "./pages/About";
@@ -77,37 +134,32 @@ import Calories from "./pages/calories";
 import Water from "./pages/water";
 import Bodyinfo from "./pages/Bodyinfo";
 import Mindtrainer from "./pages/Mindtrainer";
+import Products from "./pages/Products";
+import TrainerProfile from "./pages/TrainerProfile";
 
+const App = () => {
+  return (
+    <BrowserRouter>
+      <Page />
 
-// import Shop from "./component/Shop";
-// import State from "./component/State";
+      <Routes>
+        <Route path="/" element={<Home1 />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/trainers" element={<Trainers />} />
+        <Route path="/membership" element={<Membership />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/BMI" element={<BMI />} />
+        <Route path="/calories" element={<Calories />} />
+        <Route path="/water" element={<Water />} />
+        <Route path="/bodyinfo" element={<Bodyinfo />} />
+        <Route path="/Mindtrainer" element={<Mindtrainer />} />
+        <Route path="/loginnav" element={<Loginnav />} />
+         <Route path="/products" element={<Products />} />
+        <Route path="/trainers/:slug" element={<TrainerProfile />} />
 
-const App=()=>{
-  return(
-   <>
-   <BrowserRouter>
-   <Page/>
-   <Routes>
-  <Route path="/" element={<Home1 />}/>
-  <Route path="BMI" element={<BMI/>}/>
-  <Route path="calories" element={<Calories/>}/>
-  <Route path="water" element={<Water/>}/>
-  <Route path="bodyinfo" element={<Bodyinfo/>}/>
-  <Route path="Mindtrainer" element={<Mindtrainer/>}/>
-  <Route path="/about" element={<About/>}/>
-   {/* <Route path="/state" element={<State/>}/> */}
-  
-  <Route path="/trainers" element={<Trainers/>}/>
-  
-  <Route path="/membership" element={<Membership/>}/>
-  <Route path="/loginnav"  element={<Loginnav/>}/>
-    {/* <Route path="/shop" element={<Shop/>}/> */}
-    <Route path="/contact" element={<Contact/>}/>
-   </Routes>
-   
-  
-   </BrowserRouter>
-   </>
-  )
-}
-export default App
+      </Routes>
+    </BrowserRouter>
+  );
+};
+
+export default App;

@@ -51,7 +51,8 @@ const Home1=()=>{
         </p>
 
         <button className="bg-orange-500 hover:bg-orange-600 px-6 py-3 rounded-lg text-lg font-semibold">
-          Get Started Today
+
+          <Link to="/Loginnav">   Get Started Today </Link>
         </button>
       </div>
     </div>
@@ -219,7 +220,7 @@ const Home1=()=>{
 
     
 
-    <div className="bg-zinc-900 rounded-2xl p-8 text-center border border-zinc-700 hover:border-orange-500 hover:-translate-y-2 transition duration-300">
+    {/* <div className="bg-zinc-900 rounded-2xl p-8 text-center border border-zinc-700 hover:border-orange-500 hover:-translate-y-2 transition duration-300">
 
       <FaGamepad className="text-5xl text-orange-500 mx-auto mb-5" />
 
@@ -235,7 +236,7 @@ const Home1=()=>{
         Explore
       </button>
 
-    </div>
+    </div> */}
 
   </div>
 
